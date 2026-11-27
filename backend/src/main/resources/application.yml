@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: occultry-api
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/occultry}
+    username: ${DATABASE_USERNAME:occultry}
+    password: ${DATABASE_PASSWORD:occultry}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+app:
+  cors-origin: ${CORS_ORIGIN:http://localhost:5173}

@@ -2,29 +2,24 @@
 
 ## Done
 
-- [x] Copied `Brief.md` and `Agents.md` into the project root.
-- [x] Created `KEYS_NEEDED.md` and `.env.example`.
-- [x] Scaffolded a Next.js 14 TypeScript app.
-- [x] Implemented the ARCANUM community homepage.
-- [x] Added mock boards, posts, tags, categories, country badges, and search ranking.
-- [x] Added protected modal flows for sign-in, writing, and board creation.
-- [x] Added mock `/api/search` and `/api/geo` endpoints.
-- [x] Added Supabase schema and RLS draft.
-- [x] Added country/language viewing for Korean, English, Japanese, and Portuguese.
-- [x] Localized UI labels, board descriptions, post titles, post bodies, dates, and search results.
-- [x] Stored provided Supabase credentials in ignored `.env.local`.
-- [x] Connected email/password and OAuth buttons to Supabase Auth client.
+- [x] Removed the previous ARCANUM/Next.js implementation.
+- [x] Copied the new OCCULTRY `BRIEF.md` into the project root.
+- [x] Created a React Vite frontend structure.
+- [x] Created a Spring Boot backend skeleton.
+- [x] Added PostgreSQL schema draft for books, forum, feed, tags, notes, and search logs.
+- [x] Added mock-first Library, Forum, and Feed UI.
 
-## Pending With Real Keys
+## Next
 
-- [ ] Enable and configure Google OAuth and Apple OAuth providers in the Supabase dashboard.
-- [ ] Replace mock CRUD with Supabase mutations.
-- [ ] Replace mock geo detection with ip-api.com or ipinfo.io plus server-side caching.
-- [ ] Store user language preference in profile settings after real auth is connected.
-- [ ] Add Playwright E2E tests after the real auth callback URLs are configured.
-- [ ] Configure Vercel deployment and production domain.
+- [ ] Connect frontend API calls to Spring Boot endpoints.
+- [ ] Implement JWT auth with Spring Security.
+- [ ] Apply PostgreSQL schema and add JPA entities/repositories.
+- [ ] Add book popularity and search scoring API.
+- [ ] Add book-linked forum post creation.
+- [ ] Add private/public feed profile behavior.
+- [ ] Add Vercel frontend deployment and Railway/Render backend deployment.
 
 ## Blockers
 
-- Supabase project credentials are needed for real persistence and OAuth.
-- Apple OAuth requires Apple Developer configuration.
+- OAuth provider credentials are needed for Google and Apple sign-in.
+- PostgreSQL connection details are needed before backend persistence can run.
